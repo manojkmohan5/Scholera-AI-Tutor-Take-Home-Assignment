@@ -1,0 +1,15 @@
+fastapi>=0.115,<1.0
+uvicorn[standard]>=0.32,<1.0
+python-multipart>=0.0.19
+llama-index>=0.12.33,<0.13
+llama-index-vector-stores-faiss>=0.3.0,<0.4
+llama-index-embeddings-huggingface>=0.4.0,<0.5
+faiss-cpu>=1.10.0
+transformers>=4.46,<5.0
+torch>=2.9.0
+sentence-transformers>=3.3.1
+PyMuPDF>=1.25.1
+pydantic>=2.10,<3.0
+sentencepiece>=0.2.0
+protobuf>=5.29.0
+python-dotenv>=1.0.1

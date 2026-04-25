@@ -1,0 +1,68 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color: #ffffff;
+  background:
+    radial-gradient(circle at top left, rgba(30, 215, 96, 0.22), transparent 26%),
+    radial-gradient(circle at top right, rgba(80, 80, 80, 0.16), transparent 28%),
+    linear-gradient(180deg, #0a0a0a 0%, #121212 50%, #070707 100%);
+  font-family: "Segoe UI", sans-serif;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  background: #070707;
+}
+
+body {
+  min-height: 100vh;
+  margin: 0;
+  background: transparent;
+}
+
+#root {
+  min-height: 100vh;
+}
+
+.spotify-panel {
+  background: linear-gradient(180deg, rgba(36, 36, 36, 0.94) 0%, rgba(18, 18, 18, 0.98) 100%);
+  border: 1px solid rgba(255, 255, 255, 0.06);
+  box-shadow: 0 24px 80px rgba(0, 0, 0, 0.35);
+}
+
+.spotify-scroll::-webkit-scrollbar {
+  width: 10px;
+}
+
+.spotify-scroll::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+.spotify-scroll::-webkit-scrollbar-thumb {
+  background: rgba(255, 255, 255, 0.12);
+  border-radius: 999px;
+}
+
+.aurora-ring {
+  position: relative;
+}
+
+.aurora-ring::before {
+  content: "";
+  position: absolute;
+  inset: -1px;
+  border-radius: inherit;
+  padding: 1px;
+  background: linear-gradient(135deg, rgba(30, 215, 96, 0.75), rgba(255, 255, 255, 0.08));
+  -webkit-mask:
+    linear-gradient(#fff 0 0) content-box,
+    linear-gradient(#fff 0 0);
+  -webkit-mask-composite: xor;
+  mask-composite: exclude;
+  pointer-events: none;
+}
